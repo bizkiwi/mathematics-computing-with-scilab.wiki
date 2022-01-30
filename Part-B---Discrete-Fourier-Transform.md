@@ -1,1 +1,5 @@
-Part B - Discrete Fourier Transform
+## Requirements
+
+## Scilab Plotted Graph Output
+
+## Scilab Source Code
