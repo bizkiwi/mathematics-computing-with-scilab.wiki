@@ -1,2 +1,9 @@
-# Part A - Capacitor Charging with a Resistor-Capacitor (RC) Circuit
+# Requirements
 
+# Resistor-Capacitor (RC) Circuit for Charging a Capacitor
+
+# Formula for Capacitor Voltage When Charging a Capacitor
+
+# Graph for Charging Voltage of an RC Circuit
+
+# SciLab Simulation
