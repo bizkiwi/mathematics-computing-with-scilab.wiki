@@ -1,0 +1,1 @@
+Part C - Trapezoidal and Simpson's Rules
