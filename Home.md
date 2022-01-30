@@ -3,12 +3,10 @@
 Scilab calculations and simulations for Capacitor Charging, Discrete Fourier Transform, Trapezoidal and Simpson's Rules.
 
 
-
-
 ## References
 
 This project was originally completed by **Stephen Julian** as part of his **Bachelor of Engineering Technology (Electrical)** studies. This GitHub repository delivers on intentions to publish the project work under the **MIT Licence**.
 
 **While this wiki provides a summary, the complete original project documentation is available in Adobe PDF format below:**
 
-**Julian, Stephen (2020). **[Project Report](https://drive.google.com/file/d/1nSUBq6v3RlZ27I0-GRx5GGmjGDbYySSW/view?usp=sharing)** (~13 MB PDF)
+**Julian, Stephen (28/07/2020). [Computing Assignment - MG6190 Mathematics 2](https://drive.google.com/file/d/1nSUBq6v3RlZ27I0-GRx5GGmjGDbYySSW/view?usp=sharing)** (~13 MB PDF)
