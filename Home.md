@@ -1,6 +1,6 @@
-# Mathematics Computing with Scilab wiki
+# Mathematics Computing with Scilab Wiki
 
-Scilab calculations and simulations for Capacitor Charging, Discrete Fourier Transform, Trapezoidal and Simpson's Rules.
+Scilab calculations and simulations for **Capacitor Charging**, **Discrete Fourier Transform**, **Trapezoidal** and **Simpson's Rules**.
 
 
 ## References
