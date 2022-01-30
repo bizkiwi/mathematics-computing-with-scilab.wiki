@@ -1,5 +1,3 @@
-* Part A - Sections
-
 ** Requirements
 
 ** Resistor-Capacitor (RC) Circuit for Charging a Capacitor
