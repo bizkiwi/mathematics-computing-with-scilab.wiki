@@ -14,7 +14,7 @@
 
 ## [Part B: Discrete Fourier Transform](#discrete-fourier-transform)
 
-## [Part C: ESP32 with Custom PCB](#prototype-v3-esp32-with-custom-pcb)
+## [Part C: Trapezoidal and Simpson's Rules](#trapezoidal-and-simpsons-rules)
 
 ## [Cloud Services    ](#cloud-services) ##
 
