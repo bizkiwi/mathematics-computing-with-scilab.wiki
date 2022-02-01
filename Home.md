@@ -12,11 +12,15 @@ Scilab calculations and simulations for **Capacitor Charging**, **Discrete Fouri
 ## Methodology
 
 ## Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit
+### Requirements
+### Resistor-Capacitor (RC) Circuit for Charging a Capacitor
+### Formula for Capacitor Voltage When Charging a Capacitor
+### Graph for Charging Voltage of an RC Circuit
+### Scilab Simulation
 
 ## Part B: Discrete Fourier Transform
 ### Requirements
 ### Scilab Plotted Graph Output
-### Scilab Source Code
 
 ## Part C: Trapezoidal and Simpson's Rules
 ### Requirements
@@ -27,8 +31,6 @@ Scilab calculations and simulations for **Capacitor Charging**, **Discrete Fouri
 ### Simpson's Rule
 ### Scilab Simulations
 ### Accuracy of Rules by Comparison with Direct Integration
-### Scilab Source Code
-
 
 ## Cloud Services
 
@@ -57,3 +59,13 @@ This project was originally completed by **Stephen Julian** as part of his **Bac
 **Julian, Stephen (28/07/2020). [Computing Assignment - MG6190 Mathematics 2](https://drive.google.com/file/d/1nSUBq6v3RlZ27I0-GRx5GGmjGDbYySSW/view?usp=sharing)** (~13 MB PDF, 20 pages)
 
 ## Appendices
+
+### Appendix A: Source Code
+#### [PartA.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartA.sce)
+#### [PartAcharge.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartAcharge.sce)
+#### [PartAdataGen.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartAdataGen.sce)
+#### [PartB.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartB.sce)
+#### [PartC1.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartC1.sce)
+#### [PartC2.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartC2.sce)
+#### [PartCdataGen.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartCdataGen.sce)
+#### [PartCdirectIntegration.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartCdirectIntegration.sce)
