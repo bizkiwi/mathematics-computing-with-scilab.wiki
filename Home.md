@@ -75,6 +75,7 @@ AspenCore. _RC Charging Circuit._ Retrieved from
     https://www.electronics-tutorials.ws/rc/rc_1.html
 
 AspenCore. _RC Discharging Circuit._ Retrieved from
+
     https://www.electronics-tutorials.ws/rc/rc_2.html
 
 Sharma, Manas. _Definite Integrals in SCILAB Part 01 (TUTORIAL)._ Retrieved from
