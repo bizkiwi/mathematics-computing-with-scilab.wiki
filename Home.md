@@ -17,12 +17,6 @@ Scilab calculations and simulations for **Capacitor Charging**, **Discrete Fouri
 
 ## Part B: Discrete Fourier Transform
 ### Requirements
-**_"In Scilab generate the time domain measurement data by the following commands:
-t= [1:1000] 
-y=sin((2*%pi*t)/100)+sin((2*%pi*t)/10)+sin((3*%pi*t)/3)+sin((4*%pi*t)/4) 
-Using Scilab write a function to implement the Discrete Fourier Transform (shown below) and plot the output of your function in the frequency domain. (note the time step is 1ms). 
-[]()
-Your written submission should clearly show the results obtained and with the listing of the functions you have written."_ - Requirements Document**
 ![Part B: Requirement Instructions](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/part-b-requirement-instructions.jpg)
 
 ### Scilab Plotted Graph Output
