@@ -38,8 +38,13 @@ Your written submission should clearly show the results obtained and commentary 
 ### Data Generation
 ### Direct Integration
 ### Scilab Source Code
+
 ### Trapezoidal Rule
+![Trapezoidal Rule Output](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/trapezoidal-rule-output.jpg)
+
 ### Simpson's Rule
+![Simpson's Rule Output](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/simpsons-rule-output.jpg)
+
 ### Scilab Simulations
 ### Accuracy of Rules by Comparison with Direct Integration
 ![Accuracy of Rules by Comparison with Direct Integration](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/accuracy-of-rules-by-comparison-with-direct-integration.jpg)
