@@ -85,16 +85,16 @@ This project was originally completed by **Stephen Julian** as part of his **Bac
   https://youtu.be/BJXl-b6QRK4
 
 #### Svirin, A. [_Simpson’s Rule_]. Retrieved from: 
-  https://www.math24.net/simpsons-rule/
+     https://www.math24.net/simpsons-rule/
     
 #### Svirin, A. [_Trapezoidal Rule_]. Retrieved from: 
-  https://www.math24.net/trapezoidal-rule/
+    https://www.math24.net/trapezoidal-rule/
 
 #### Umair, M. [_Simpson Rule in Matlab - Math with Umair_]. Retrieved from: 
-  https://youtu.be/qT3516Gong8
+   https://youtu.be/qT3516Gong8
 
 #### Umair, M. [_Trapezoidal Rule Matlab Code - Math with Umair_]. Retrieved from: 
-    
+    https://youtu.be/LOfu32j730w
     
 
 ## Appendices
