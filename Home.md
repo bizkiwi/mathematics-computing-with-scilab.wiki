@@ -93,8 +93,8 @@ This project was originally completed by **Stephen Julian** as part of his **Bac
 #### Umair, M. _Simpson Rule in Matlab - Math with Umair._ Retrieved from: ####
     https://youtu.be/qT3516Gong8
 
-#### Umair, M. _Trapezoidal Rule Matlab Code - Math with Umair._ Retrieved from: ####
-    https://youtu.be/LOfu32j730w
+[[https://youtu.be/LOfu32j730w|Umair, M. _Trapezoidal Rule Matlab Code - Math with Umair._ Retrieved from:]]
+    
 
 ## Appendices
 
