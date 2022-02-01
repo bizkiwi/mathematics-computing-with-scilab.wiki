@@ -7,11 +7,11 @@ Scilab calculations and simulations for **Capacitor Charging**, **Discrete Fouri
 
 ## Requirements
 
-## Research
+** Research
 
-## Methodology
+** Methodology
 
-## [Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit](https://github.com/bizkiwi/mathematics-computing-with-scilab/wiki/Part-A---Capacitor-Charging-with-a-Resistor-Capacitor-(RC)-Circuit)
+** [Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit](https://github.com/bizkiwi/mathematics-computing-with-scilab/wiki/Part-A---Capacitor-Charging-with-a-Resistor-Capacitor-(RC)-Circuit)
 
 ## [Part B: Discrete Fourier Transform](https://github.com/bizkiwi/mathematics-computing-with-scilab/wiki/Part-B---Discrete-Fourier-Transform)
 
