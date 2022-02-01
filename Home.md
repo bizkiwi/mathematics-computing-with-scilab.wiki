@@ -13,6 +13,7 @@ Scilab calculations and simulations for **Capacitor Charging**, **Discrete Fouri
 ### Formula for Capacitor Voltage When Charging a Capacitor
 ### Graph for Charging Voltage of an RC Circuit
 ### Scilab Simulation
+![Scilab Plotted Graph Output](https://github.com/bizkiwi/graph-for-capacitor-charging-voltage-of-an-RC-circuit--scilab-simulation.jpg)
 
 ## Part B: Discrete Fourier Transform
 ### Requirements
