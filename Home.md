@@ -41,7 +41,7 @@ Your written submission should clearly show the results obtained and commentary 
 ### Simpson's Rule
 ### Scilab Simulations
 ### Accuracy of Rules by Comparison with Direct Integration
-![Accuracy of Rules by Comparison with Direct Integration](#accuracy-of-rules-by-comparison-with-direct-integration.jpg)
+![Accuracy of Rules by Comparison with Direct Integration](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/accuracy-of-rules-by-comparison-with-direct-integration.jpg)
 
 ## Conclusion
 
