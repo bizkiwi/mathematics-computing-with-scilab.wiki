@@ -10,7 +10,7 @@
 
 ## [Methodology    ](#methodology) ##
 
-## [Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit](#capacitor-charging-with-a-resistor-capacitor-rc-circuit)
+## [Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit](https://github.com/bizkiwi/mathematics-computing-with-scilab/wiki/Part-A---Capacitor-Charging-with-a-Resistor-Capacitor-(RC)-Circuit)
 
 ## [Part B: Discrete Fourier Transform](#discrete-fourier-transform)
 
