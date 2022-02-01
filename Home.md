@@ -50,7 +50,9 @@ Your written submission should clearly show the results obtained and commentary 
 
 ## References
 
-This project was originally completed by **Stephen Julian** as part of his **Bachelor of Engineering Technology (Electrical)** studies. This GitHub repository delivers on intentions to publish the project work under the **[MIT License](https://choosealicense.com/licenses/mit/)**.
+This project was originally completed by **Stephen Julian** as part of his **Bachelor of Engineering Technology (Electrical)** studies. 
+
+**This GitHub repository delivers on intentions to publish the project work under the [MIT License](https://choosealicense.com/licenses/mit/)**.
 
 **While this wiki provides a summary, the complete original project documentation is available in Adobe PDF format below:**
 
