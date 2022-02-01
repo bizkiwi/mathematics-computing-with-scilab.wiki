@@ -51,6 +51,12 @@ Your written submission should clearly show the results obtained and commentary 
 
 ## Conclusion
 
+## Resources ##
+**Additional resources about Scilab for further study:**
+#### Scilab Download - https://www.scilab.org/
+#### Scilab Software - https://www.scilab.org/software/scilab
+#### Scilab Tutorials - https://www.scilab.org/tutorials
+
 ## List of Figures
 
 ## References
