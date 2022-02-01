@@ -11,7 +11,7 @@ Scilab calculations and simulations for **Capacitor Charging**, **Discrete Fouri
 
 ## Methodology
 
-## [Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit](Part-A---Capacitor-Charging-with-a-Resistor-Capacitor-(RC)-Circuit)
+## [Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit](#part-a-capacitor-charging-with-a-resistor-capacitor-rc-circuit)
 
 ## [Part B: Discrete Fourier Transform](Part-B---Discrete-Fourier-Transform)
 
