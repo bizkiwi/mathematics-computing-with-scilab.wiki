@@ -14,7 +14,7 @@
 
 ## [Part B: Discrete Fourier Transform](https://github.com/bizkiwi/mathematics-computing-with-scilab/wiki/Part-B---Discrete-Fourier-Transform)
 
-## [Part C: Trapezoidal and Simpson's Rules](https://github.com/bizkiwi/mathematics-computing-with-scilab/wiki#part-c---trapezoidal-and-simpsons-rules)
+## [Part C: Trapezoidal and Simpson's Rules](https://github.com/bizkiwi/mathematics-computing-with-scilab/wiki#Part-C---Trapezoidal-and-Simpsons-Rules)
 
 ## [Cloud Services    ](#cloud-services) ##
 
