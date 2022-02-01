@@ -24,7 +24,7 @@ Using Scilab write a function to implement the Discrete Fourier Transform (shown
 Your written submission should clearly show the results obtained and with the listing of the functions you have written.
 
 ### Scilab Plotted Graph Output
-
+![Scilab Plotted Graph Output](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/part-b-scilab-plotted-graph-output.jpg)
 
 ## Part C: Trapezoidal and Simpson's Rules
 ### Requirements
