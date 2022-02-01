@@ -10,11 +10,11 @@
 
 ## [Methodology    ](#methodology) ##
 
-## [Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit](#part-a-capacitor-charging-with-a-resistor-capacitor-rc-circuit)
+## [Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit ](#part-a--capacitor-charging-with-a-resistor-capacitor-rc-circuit)
 
-## [Part B: Discrete Fourier Transform](#part-b-discrete-fourier-transform)
+## [Part B: Discrete Fourier Transform ](#part-b--discrete-fourier-transform)
 
-## [Part C: Trapezoidal and Simpson's Rules](#part-c-trapezoidal-and-simpsons-rules)
+## [Part C: Trapezoidal and Simpson's Rules ](#part-c--trapezoidal-and-simpsons-rules)
 
 ## [Cloud Services    ](#cloud-services) ##
 
