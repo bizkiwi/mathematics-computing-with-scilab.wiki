@@ -1,21 +1,21 @@
-* Mathematics Computing with Scilab Wiki
+# Mathematics Computing with Scilab Wiki
 
-** Introduction
+## Introduction
 Scilab calculations and simulations for **Capacitor Charging**, **Discrete Fourier Transform**, **Trapezoidal** and **Simpson's Rules**.
 
-** Motivation
+## Motivation
 
-** Requirements
+## Requirements
 
-** Research
+## Research
 
-** Methodology
+## Methodology
 
-** [Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit](Part-A---Capacitor-Charging-with-a-Resistor-Capacitor-(RC)-Circuit)
+## [Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit](Part-A---Capacitor-Charging-with-a-Resistor-Capacitor-(RC)-Circuit)
 
-** [Part B: Discrete Fourier Transform](Part-B---Discrete-Fourier-Transform)
+## [Part B: Discrete Fourier Transform](Part-B---Discrete-Fourier-Transform)
 
-** [Part C: Trapezoidal and Simpson's Rules](#Part-C---Trapezoidal-and-Simpsons-Rules)
+## [Part C: Trapezoidal and Simpson's Rules](#Part-C---Trapezoidal-and-Simpsons-Rules)
 
 ## Cloud Services
 
