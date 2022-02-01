@@ -69,18 +69,15 @@ This project was originally completed by **Stephen Julian** as part of his **Bac
 
 **While this wiki provides a summary, the complete original project documentation is available in Adobe PDF format below:**
 
-#### Julian, Stephen (28/07/2020). [_Computing Assignment - MG6190 Mathematics 2_]. Retrieved from:
-    https://drive.google.com/file/d/1nSUBq6v3RlZ27I0-GRx5GGmjGDbYySSW/view?usp=sharing (~13 MB PDF, 20 pages)
+#### Julian, Stephen (28/07/2020). [_Computing Assignment - MG6190 Mathematics 2_]. Retrieved from: https://drive.google.com/file/d/1nSUBq6v3RlZ27I0-GRx5GGmjGDbYySSW/view?usp=sharing (~13 MB PDF, 20 pages)
 
-#### AspenCore. [_RC Charging Circuit_]. Retrieved from:
-    https://www.electronics-tutorials.ws/rc/rc_1.html
+#### AspenCore. [_RC Charging Circuit_]. Retrieved from: https://www.electronics-tutorials.ws/rc/rc_1.html
 
-#### AspenCore. [_RC Discharging Circuit_]. Retrieved from:
-    https://www.electronics-tutorials.ws/rc/rc_2.html
+#### AspenCore. [_RC Discharging Circuit_]. Retrieved from: https://www.electronics-tutorials.ws/rc/rc_2.html
 
-#### Sharma, Manas. Definite Integrals in SCILAB Part 01 (TUTORIAL) - https://youtu.be/jtlwteELEQE
+#### Sharma, Manas. [_Definite Integrals in SCILAB Part 01 (TUTORIAL)_]. Retrieved from: https://youtu.be/jtlwteELEQE
     
-#### Sharma, Manas. Definite Integrals in SCILAB Part 02 (TUTORIAL) - https://youtu.be/BJXl-b6QRK4
+#### Sharma, Manas. [_Definite Integrals in SCILAB Part 02 (TUTORIAL)_]. Retrieved from: https://youtu.be/BJXl-b6QRK4
 
 #### Svirin, A. Simpson’s Rule - https://www.math24.net/simpsons-rule/
     
