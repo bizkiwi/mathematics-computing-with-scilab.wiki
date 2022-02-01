@@ -61,11 +61,11 @@ This project was originally completed by **Stephen Julian** as part of his **Bac
 ## Appendices
 
 ### Appendix A: Source Code
-#### [PartA.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartA.sce)
-#### [PartAcharge.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartAcharge.sce)
-#### [PartAdataGen.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartAdataGen.sce)
-#### [PartB.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartB.sce)
-#### [PartC1.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartC1.sce)
-#### [PartC2.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartC2.sce)
-#### [PartCdataGen.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartCdataGen.sce)
-#### [PartCdirectIntegration.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartCdirectIntegration.sce)
+#### [PartA.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartA.sce) (Scilab)
+#### [PartAcharge.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartAcharge.sce) (Scilab)
+#### [PartAdataGen.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartAdataGen.sce) (Scilab)
+#### [PartB.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartB.sce) (Scilab)
+#### [PartC1.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartC1.sce) (Scilab)
+#### [PartC2.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartC2.sce) (Scilab)
+#### [PartCdataGen.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartCdataGen.sce) (Scilab)
+#### [PartCdirectIntegration.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/PartCdirectIntegration.sce) (Scilab)
