@@ -14,12 +14,21 @@ Scilab calculations and simulations for **Capacitor Charging**, **Discrete Fouri
 ## Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit
 
 ## Part B: Discrete Fourier Transform
-
 ### Requirements
 ### Scilab Plotted Graph Output
 ### Scilab Source Code
 
 ## Part C: Trapezoidal and Simpson's Rules
+### Requirements
+### Data Generation
+### Direct Integration
+### Scilab Source Code
+### Trapezoidal Rule
+### Simpson's Rule
+### Scilab Simulations
+### Accuracy of Rules by Comparison with Direct Integration
+### Scilab Source Code
+
 
 ## Cloud Services
 
