@@ -15,7 +15,7 @@ Scilab calculations and simulations for **Capacitor Charging**, **Discrete Fouri
 
 ## [Part B - Discrete Fourier Transform](https://github.com/bizkiwi/mathematics-computing-with-scilab/wiki/Part-B---Discrete-Fourier-Transform)
 
-## [Part C - Trapezoidal and Simpson's Rules](https://github.com/bizkiwi/mathematics-computing-with-scilab/wiki/Part-C---Trapezoidal-and-Simpson's-Rules)
+## [Part C - Trapezoidal and Simpson's Rules](#trapezoidal-and-simpsons-rules)
 
 ## Cloud Services
 
