@@ -12,7 +12,7 @@
 
 ## [Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit ](https://github.com/bizkiwi/mathematics-computing-with-scilab/wiki#part-a-capacitor-charging-with-a-resistor-capacitor-rc-circuit)
 
-## [Part B: Discrete Fourier Transform ](#part-b--discrete-fourier-transform)
+## [Part B: Discrete Fourier Transform ](https://github.com/bizkiwi/mathematics-computing-with-scilab/wiki#part-b-discrete-fourier-transform)
 
 ## [Part C: Trapezoidal and Simpson's Rules ](#part-c--trapezoidal-and-simpsons-rules)
 
