@@ -10,11 +10,11 @@
 
 ## [Methodology    ](#methodology) ##
 
-## [Prototype V1: ESP8266 Development Board](#prototype-v1-esp8266-development-board)
+## [Part A: ESP8266 Development Board](#prototype-v1-esp8266-development-board)
 
-## [Prototype V2: ESP32 Development Board](#prototype-v2-esp32-development-board)
+## [Part B: ESP32 Development Board](#prototype-v2-esp32-development-board)
 
-## [Prototype V3: ESP32 with Custom PCB](#prototype-v3-esp32-with-custom-pcb)
+## [Part C: ESP32 with Custom PCB](#prototype-v3-esp32-with-custom-pcb)
 
 ## [Cloud Services    ](#cloud-services) ##
 
