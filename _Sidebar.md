@@ -12,6 +12,8 @@
 
 ## [Conclusion    ](#conclusion) ##
 
+## [Resources    ](#resources) ##
+
 ## [List of Figures    ](#list-of-figures) ##
 
 ## [References    ](#references) ##
