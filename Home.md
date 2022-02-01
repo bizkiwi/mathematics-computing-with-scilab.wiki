@@ -15,6 +15,10 @@ Scilab calculations and simulations for **Capacitor Charging**, **Discrete Fouri
 
 ## Part B: Discrete Fourier Transform
 
+### Requirements
+### Scilab Plotted Graph Output
+### Scilab Source Code
+
 ## Part C: Trapezoidal and Simpson's Rules
 
 ## Cloud Services
