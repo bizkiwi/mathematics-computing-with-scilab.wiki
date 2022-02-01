@@ -1,4 +1,4 @@
-## [Wireless Temperature Monitor Wiki](https://github.com/bizkiwi/wireless-temp-monitor/wiki/#mathematics-computing-with-scilab)
+## [Mathematics Computing with Scilab Wiki](https://github.com/bizkiwi/wireless-temp-monitor/wiki/#mathematics-computing-with-scilab)
 
 ## [Introduction    ](#introduction) ##
 
