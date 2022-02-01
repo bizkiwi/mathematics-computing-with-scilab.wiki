@@ -7,7 +7,7 @@ Scilab calculations and simulations for **Capacitor Charging**, **Discrete Fouri
 
 ## Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit
 ### Requirements
-**_"Choose a mathematical formula that comes from a real world application (try to get one you use in one of your other courses). Your formula should have at least two parameters. Select two parameters of interest so that your formula can be thought of as a function of two variables. Implement your function in Scilab along with some explanatory text (for example what the function value represents, what the parameters are, units etc). In your submission discuss the domain and range of your function. Your function should be different from everyone else’s. Your written submission should clearly show the results obtained and commentary along with the listing of the function you have written."_**
+**_"Choose a mathematical formula that comes from a real world application (try to get one you use in one of your other courses). Your formula should have at least two parameters. Select two parameters of interest so that your formula can be thought of as a function of two variables. Implement your function in Scilab along with some explanatory text (for example what the function value represents, what the parameters are, units etc). In your submission discuss the domain and range of your function. Your function should be different from everyone else’s. Your written submission should clearly show the results obtained and commentary along with the listing of the function you have written." - Requirements Document_**
 
 ### Resistor-Capacitor (RC) Circuit for Charging a Capacitor
 ### Formula for Capacitor Voltage When Charging a Capacitor
@@ -41,7 +41,7 @@ Your written submission should clearly show the results obtained and commentary 
 ### Simpson's Rule
 ### Scilab Simulations
 ### Accuracy of Rules by Comparison with Direct Integration
-
+![Accuracy of Rules by Comparison with Direct Integration](#accuracy-of-rules-by-comparison-with-direct-integration.jpg)
 
 ## Conclusion
 
