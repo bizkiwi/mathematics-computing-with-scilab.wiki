@@ -11,11 +11,11 @@ Scilab calculations and simulations for **Capacitor Charging**, **Discrete Fouri
 
 ## Methodology
 
-## [Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit]
+## Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit
 
-## [Part B: Discrete Fourier Transform]
+## Part B: Discrete Fourier Transform
 
-## [Part C: Trapezoidal and Simpson's Rules]
+## Part C: Trapezoidal and Simpson's Rules
 
 ## Cloud Services
 
