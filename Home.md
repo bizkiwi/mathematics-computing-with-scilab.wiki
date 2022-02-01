@@ -29,7 +29,6 @@ x=0:100 y=((8*sin(%pi*x/15))^2)./x
 Using Scilab write functions to implement the integration of the data between x= o and x=100 using the Trapezoidal Rule and Simpson’s Rule 
 Using intervals of (x) as 10,5,1 for both functions compare and comment on the accuracy of the results obtained. 
 Your written submission should clearly show the results obtained and commentary on the comparison along with the listing of the functions you have written."_ - Requirements Document**
-part-b-requirement-instructions.jpg
 
 ### Data Generation
 ![Part C: Data Generation (Scilab Simulation)](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/part-c-data-generation--scilab-simulation.jpg)
@@ -41,12 +40,15 @@ part-b-requirement-instructions.jpg
 ![Scilab Plotted Graph Output](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/part-b-scilab-plotted-graph-output.jpg)
 
 ### Trapezoidal Rule
-![Trapezoidal Rule Output](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/trapezoidal-rule-output.jpg)
+
 
 ### Simpson's Rule
-![Simpson's Rule Output](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/simpsons-rule-output.jpg)
+
 
 ### Scilab Simulations
+![Trapezoidal Rule Output](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/trapezoidal-rule-output.jpg)
+![Simpson's Rule Output](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/simpsons-rule-output.jpg)
+
 ### Accuracy of Rules by Comparison with Direct Integration
 ![Accuracy of Rules by Comparison with Direct Integration](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/accuracy-of-rules-by-comparison-with-direct-integration.jpg)
 
