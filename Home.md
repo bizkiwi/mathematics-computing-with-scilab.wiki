@@ -36,8 +36,13 @@ Using intervals of (x) as 10,5,1 for both functions compare and comment on the a
 Your written submission should clearly show the results obtained and commentary on the comparison along with the listing of the functions you have written.
 
 ### Data Generation
+![Part C: Data Generation (Scilab Simulation)](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/part-c-data-generation--scilab-simulation.jpg)
+
 ### Direct Integration
+![Part C: Direct Integration (Scilab Simulation)](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/part-c-direct-integration--scilab-simulation.jpg)
+
 ### Scilab Source Code
+![Scilab Plotted Graph Output](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/part-b-scilab-plotted-graph-output.jpg)
 
 ### Trapezoidal Rule
 ![Trapezoidal Rule Output](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/trapezoidal-rule-output.jpg)
