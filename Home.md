@@ -3,6 +3,7 @@
 ## Introduction
 Scilab calculations and simulations for **Capacitor Charging**, **Discrete Fourier Transform**, **Trapezoidal** and **Simpson's Rules**.
 
+## Motivation
 
 ## Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit
 ### Requirements
