@@ -69,32 +69,32 @@ This project was originally completed by **Stephen Julian** as part of his **Bac
 
 **While this wiki provides a summary, the complete original project documentation is available in Adobe PDF format below:**
 
-#### Julian, Stephen (28/07/2020). [_Computing Assignment - MG6190 Mathematics 2_]. Retrieved from: 
+#### Julian, Stephen (28/07/2020). _Computing Assignment - MG6190 Mathematics 2_. Retrieved from
 https://drive.google.com/file/d/1nSUBq6v3RlZ27I0-GRx5GGmjGDbYySSW/view?usp=sharing (~13 MB PDF, 20 pages)
 
-#### AspenCore. [_RC Charging Circuit_]. Retrieved from: 
+#### AspenCore. _RC Charging Circuit_. Retrieved from
 https://www.electronics-tutorials.ws/rc/rc_1.html
 
-#### AspenCore. [_RC Discharging Circuit_]. Retrieved from: 
+#### AspenCore. _RC Discharging Circuit_. Retrieved from
 https://www.electronics-tutorials.ws/rc/rc_2.html
 
-#### Sharma, Manas. [_Definite Integrals in SCILAB Part 01 (TUTORIAL)_]. Retrieved from: 
+#### Sharma, Manas. _Definite Integrals in SCILAB Part 01 (TUTORIAL)_. Retrieved from
 https://youtu.be/jtlwteELEQE
     
-#### Sharma, Manas. [_Definite Integrals in SCILAB Part 02 (TUTORIAL)_]. Retrieved from: 
-https://youtu.be/BJXl-b6QRK4
+#### Sharma, Manas. _Definite Integrals in SCILAB Part 02 (TUTORIAL)_. Retrieved from
+     https://youtu.be/BJXl-b6QRK4
 
-#### Svirin, A. [_Simpson’s Rule_]. Retrieved from: 
-https://www.math24.net/simpsons-rule/
+#### Svirin, A. _Simpson’s Rule_. Retrieved from
+    https://www.math24.net/simpsons-rule/
     
 #### Svirin, A. _Trapezoidal Rule_. Retrieved from
-https://www.math24.net/trapezoidal-rule/
+   https://www.math24.net/trapezoidal-rule/
 
 #### Umair, M. _Simpson Rule in Matlab - Math with Umair_. Retrieved from
-https://youtu.be/qT3516Gong8
+ https://youtu.be/qT3516Gong8
 
 #### Umair, M. _Trapezoidal Rule Matlab Code - Math with Umair_. Retrieved from
-https://youtu.be/LOfu32j730w
+  https://youtu.be/LOfu32j730w
     
 
 ## Appendices
