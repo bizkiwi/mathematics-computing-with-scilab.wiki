@@ -58,7 +58,6 @@ Your written submission should clearly show the results obtained and commentary 
 #### Scilab Tutorials - https://www.scilab.org/tutorials
 
 
-
 ## List of Figures
 
 ## References
@@ -82,19 +81,19 @@ https://www.electronics-tutorials.ws/rc/rc_2.html
 https://youtu.be/jtlwteELEQE
     
 #### Sharma, Manas. _Definite Integrals in SCILAB Part 02 (TUTORIAL)_. Retrieved from
-     https://youtu.be/BJXl-b6QRK4
+https://youtu.be/BJXl-b6QRK4
 
 #### Svirin, A. _Simpson’s Rule_. Retrieved from
-    https://www.math24.net/simpsons-rule/
+https://www.math24.net/simpsons-rule/
     
 #### Svirin, A. _Trapezoidal Rule_. Retrieved from
-   https://www.math24.net/trapezoidal-rule/
+https://www.math24.net/trapezoidal-rule/
 
 #### Umair, M. _Simpson Rule in Matlab - Math with Umair_. Retrieved from
- https://youtu.be/qT3516Gong8
+https://youtu.be/qT3516Gong8
 
 #### Umair, M. _Trapezoidal Rule Matlab Code - Math with Umair_. Retrieved from
-  https://youtu.be/LOfu32j730w
+https://youtu.be/LOfu32j730w
     
 
 ## Appendices
