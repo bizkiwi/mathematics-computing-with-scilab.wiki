@@ -10,7 +10,7 @@
 
 ## [Methodology    ](#methodology) ##
 
-## [Part A: ESP8266 Development Board](#prototype-v1-esp8266-development-board)
+## [Part A: Capacitor Charging with a Resistor-Capacitor (RC) Circuit](#capacitor-charging-with-a-resistor-capacitor-rc-circuit)
 
 ## [Part B: Discrete Fourier Transform](#discrete-fourier-transform)
 
