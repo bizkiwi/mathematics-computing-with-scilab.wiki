@@ -42,11 +42,11 @@ This project was originally completed by **Stephen Julian** as part of his **Bac
 ## Appendices
 
 ### Appendix A: Scilab Files
-#### [PartA.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab/PartA.sce) (Scilab)
-#### [PartAcharge.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab/PartAcharge.sce) (Scilab)
-#### [PartAdataGen.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab/PartAdataGen.sce) (Scilab)
-#### [PartB.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab/PartB.sce) (Scilab)
-#### [PartC1.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab/PartC1.sce) (Scilab)
-#### [PartC2.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab/PartC2.sce) (Scilab)
-#### [PartCdataGen.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab/PartCdataGen.sce) (Scilab)
-#### [PartCdirectIntegration.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab/PartCdirectIntegration.sce) (Scilab)
+#### [PartA.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab-files/PartA.sce) (Scilab)
+#### [PartAcharge.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab-files/PartAcharge.sce) (Scilab)
+#### [PartAdataGen.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab-files/PartAdataGen.sce) (Scilab)
+#### [PartB.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab-files/PartB.sce) (Scilab)
+#### [PartC1.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab-files/PartC1.sce) (Scilab)
+#### [PartC2.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab-files/PartC2.sce) (Scilab)
+#### [PartCdataGen.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab-files/PartCdataGen.sce) (Scilab)
+#### [PartCdirectIntegration.sce](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/scilab-files/PartCdirectIntegration.sce) (Scilab)
