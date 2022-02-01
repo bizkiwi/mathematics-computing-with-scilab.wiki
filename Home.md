@@ -36,9 +36,6 @@ Your written submission should clearly show the results obtained and commentary 
 ### Direct Integration
 ![Part C: Direct Integration (Scilab Simulation)](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/part-c-direct-integration--scilab-simulation.jpg)
 
-### Scilab Source Code
-![Scilab Plotted Graph Output](https://github.com/bizkiwi/mathematics-computing-with-scilab/blob/main/docs/part-b-scilab-plotted-graph-output.jpg)
-
 ### Trapezoidal Rule
 
 
