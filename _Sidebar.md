@@ -14,7 +14,7 @@
 
 ## [Resources    ](#resources) ##
 
-## [Figures List    ](#figures-list) ##
+## [Figures    ](#figures) ##
 
 ## [References    ](#references) ##
 
