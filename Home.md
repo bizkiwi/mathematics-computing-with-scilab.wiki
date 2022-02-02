@@ -58,7 +58,7 @@ Your written submission should clearly show the results obtained and commentary 
 #### Scilab Tutorials - https://www.scilab.org/tutorials
 
 
-## Figures List
+## Figures
 
 ## References
 
