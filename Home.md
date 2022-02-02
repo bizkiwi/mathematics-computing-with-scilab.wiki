@@ -58,18 +58,17 @@ Your written submission should clearly show the results obtained and commentary 
 #### Scilab Tutorials - https://www.scilab.org/tutorials
 
 
-## List of Figures
+## Figures List
 
 ## References
 
-This project was originally completed by **Stephen Julian** as part of his **Bachelor of Engineering Technology (Electrical)** studies. 
+**This project was originally completed by Stephen Julian as part of his Bachelor of Engineering Technology (Electrical) studies. **
 
 **This GitHub repository delivers on intentions to publish the project work under the [MIT License](https://choosealicense.com/licenses/mit/)**.
 
 **While this wiki provides a summary, the complete original project documentation is available in Adobe PDF format below:**
 
-#### Julian, Stephen (28/07/2020). _Computing Assignment - MG6190 Mathematics 2_. Retrieved from
-https://drive.google.com/file/d/1nSUBq6v3RlZ27I0-GRx5GGmjGDbYySSW/view?usp=sharing (~13 MB PDF, 20 pages)
+#### Julian, Stephen (28/07/2020). [_Computing Assignment - MG6190 Mathematics 2_.](https://drive.google.com/file/d/1nSUBq6v3RlZ27I0-GRx5GGmjGDbYySSW/view?usp=sharing) (~13 MB PDF, 20 pages)
 
 #### AspenCore. _RC Charging Circuit_. Retrieved from
 https://www.electronics-tutorials.ws/rc/rc_1.html
